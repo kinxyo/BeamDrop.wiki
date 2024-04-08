@@ -1,4 +1,4 @@
-## Core Functionality
+## Core Functionalities
 
 - [x] Develop a file-upload with temporary storage using Go.
 - [x] Implement download link generation
