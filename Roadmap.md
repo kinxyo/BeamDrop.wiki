@@ -3,7 +3,7 @@
 - [x] Develop a file-upload with temporary storage using Go.
 - [x] Implement download link generation
 - [x] Build the minimal UI using vanilla JavaScript.
-- [ ] Improve basic security measures.
+- [x] Improve basic security measures.
 
 ## Direct Connection
 
