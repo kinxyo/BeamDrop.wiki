@@ -1,10 +1,8 @@
-## Improvements
+## Features
 
-### Features
+- [ ] Implement `WebRTC` for for peer-to-peer file-tranfer; eliminating the need for storing in server.
 
-- [ ] Implement WebRTC for for peer-to-peer file tranfer; eliminating the need for storing in server.
-
-### Security
+## Security
 
 - [ ] Add expiration time to the generated links.
 - [ ] Implement strong encryption for uploaded files both at rest and in transit.
